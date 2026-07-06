@@ -1,0 +1,4 @@
+interface:
+  display_name: "SoloEnt 模型对比"
+  short_description: "在 SoloEnt 中控制变量测试不同模型并输出对比报告"
+  default_prompt: "Use $soloent-compare-models to test two SoloEnt models on the same task and produce a comparison report."

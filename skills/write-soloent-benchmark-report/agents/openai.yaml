@@ -1,0 +1,4 @@
+interface:
+  display_name: "SoloEnt 测评报告"
+  short_description: "把录制、成本、错误与盲评整理成可发布的模型测评报告"
+  default_prompt: "使用 $write-soloent-benchmark-report 将本轮 SoloEnt 测试资料整理为可对外发布的综合测评报告。"
